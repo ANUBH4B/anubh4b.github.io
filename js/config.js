@@ -26,7 +26,7 @@ const PORTFOLIO_CONFIG = {
   links: {
     github: 'https://github.com/ANUBH4B',
     steam: 'https://steamcommunity.com/id/anubh4b',
-    xbox: 'https://account.xbox.com/en-us/profile?gamertag=ANUBHAB2004',
+    xbox: 'https://play.xbox.com/user/ANUBH4B',
     twitter: 'https://x.com/ANUBH4B',
     x: 'https://x.com/ANUBH4B',
     youtube: 'https://www.youtube.com/@anubhabgg',
@@ -40,7 +40,7 @@ const PORTFOLIO_CONFIG = {
   socialLabels: {
     github: 'GitHub: @ANUBH4B',
     steam: 'Steam: ANUBH4B',
-    xbox: 'Xbox: ANUBHAB2004',
+    xbox: 'Xbox: ANUBH4B',
     twitter: 'X: @ANUBH4B',
     x: 'X: @ANUBH4B',
     youtube: 'YouTube: AnubhabGG',
